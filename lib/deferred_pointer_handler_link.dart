@@ -1,7 +1,7 @@
 part of 'defer_pointer.dart';
 
 /// Holds a list of [_DeferPointerRenderObject]s which the [DeferredPointerHandler] widget uses to perform hit tests.
-class DeferredPointerHandlerLink extends ChangeNotifier with EquatableMixin {
+class DeferredPointerHandlerLink extends ChangeNotifier with Equatable {
   DeferredPointerHandlerLink();
   final List<_DeferPointerRenderObject> _painters = [];
 
